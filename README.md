@@ -1,44 +1,41 @@
-# 👋 Hey there, I'm Chad Avalon!
+👋 Hi, its the Chad... Avalon
 
-## 🚀 Software Engineer | 🎨 Front End Virtuoso | 💡 Product Maverick
+By day, I’m building multi-region AI infrastructure and sleek UIs. By night, I’m tinkering with every shiny new tool that drops in the agentic AI coding space — from Claude Code to Codebuff, ChatGLM, and whatever’s trending on Hacker News this week. I love pushing the edges of what’s possible with LLMs, infra, and design systems. A bit too much coffee fueled endeavouring... nothing a week of tea can't fix.
 
-![Banner Image](https://imageupload.io/M99WeD9uWKdILSo)
+🌟 What I'm up to:
 
-I'm an engineer with a relentless passion for building transformative web solutions. Whether it's sculpting captivating user interfaces with React, crafting robust state management with Redux, or rapidly deploying with Django, I aim to reshape the digital landscape one line of code at a time.
+Routly (founder/engineer): Carbon-aware LLM router with WattTime integration, deployed across AWS, GCP, and RunPod.
 
----
+Deep diving AI infra: Exploring vLLM, HuggingFace, Redis, Modal, serverless GPUs for smarter inference.
 
-### 🌟 What I'm up to:
+Agentic playground: Hacking on multi-agent workflows, MCP servers, and autonomous dev tooling.
 
-- **Leading:** Spearheading software teams, fostering innovation, and championing best practices.
-- **Creating:** Developing side projects that aim to make our online interactions more meaningful.
-- **Innovating:** Recently unleashed a microfrontend framework designed to elevate user experience.
-- **Capturing:** Beyond code, I embrace my creative side with photography and filmmaking.
+Keeping trendy: Adding shadcn/ui, Tailwind, server components to projects just to see how far I can bend them.
 
----
+Experimenting: Trying every new AI coding assistant I can get my hands on — Claude Code, Codebuff, ChatGLM — to see which one breaks first.
 
-### 🛠 Tech Stack:
+🛠 Tech & Toys:
 
-- **Front End:** React, Redux, SCSS
-- **Back End:** Django, Node.js, ExpressJS
-- **Database:** MongoDB, Postgres
-- **Testing:** Jest, Enzyme, Cypress
-- **Tools:** RxJS, JWT, PassportJS
+Front End: React, Next.js, Redux, SCSS, Tailwind, shadcn/ui
 
----
+Back End / Infra: Node.js, Python, Django, Express, Redis
 
-### 🧠 A Unique Blend:
+AI / LLMs: vLLM, HuggingFace, Mistral, OpenAI, multi-agent frameworks, Claude Code, Codebuff, ChatGLM
 
-With a foundational background in psychology, I view the digital world through a unique lens. Collaboration, and understanding the needs of others comes natural, both teammembers and product users alike.
+Cloud / Deploy: AWS, GCP, RunPod, Modal, Vercel, serverless GPU orchestration
 
----
+Database: MongoDB, Postgres, Prisma
 
-### 🤝 Connect with Me:
+Other Trends: microfrontends, agent orchestration, carbon-aware routing, multi-region scaling
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/chad-avalon)
-- 📸 [Filmmaking Portfolio](film.chadavalon.com)
+🧠 A Unique Blend:
 
----
+With a background in psychology, I approach software as both systems and stories. Whether I’m coding a physician dashboard for sleep apnea or spinning up a cluster of agents to argue with each other in AWS, I’m always asking: How does this actually help humans?
 
-Feel free to explore my repositories and drop a star ⭐ if something piques your interest! Collaboration ideas? Let's join forces and code the future.
+🤝 Connect with Me:
 
+🔗 LinkedIn
+
+📸 Filmmaking Portfolio
+
+✨ Always open to collabs on weird experiments at the intersection of AI, UX, and sustainability. Bonus points if it involves multi-agents arguing, carbon-aware routing, or a dash of chaos.
