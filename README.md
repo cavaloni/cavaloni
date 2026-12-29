@@ -1,41 +1,28 @@
-👋 Hi, its the Chad... Avalon
+# Hi, I'm Chad Avalon 👋
 
-By day, I’m building multi-region AI infrastructure and sleek UIs. By night, I’m tinkering with every shiny new tool that drops in the agentic AI coding space — from Claude Code to Codebuff, ChatGLM, and whatever’s trending on Hacker News this week. I love pushing the edges of what’s possible with LLMs, infra, and design systems. A bit too much coffee fueled endeavouring... nothing a week of tea can't fix.
+I'm a software engineer focused on AI products, evidence-driven interfaces, and tools that help people make better decisions. I've worked across frontend, full-stack, and AI integration, from clinical workflows to research and analytics tools.
 
-🌟 What I'm up to:
+My background in psychology and filmmaking shapes how I build: complex systems should be understandable, useful, and designed around the people using them.
 
-Routly (founder/engineer): Carbon-aware LLM router with WattTime integration, deployed across AWS, GCP, and RunPod.
+## Selected projects
 
-Deep diving AI infra: Exploring vLLM, HuggingFace, Redis, Modal, serverless GPUs for smarter inference.
+- **[Project HQ — Evidence Showcase](https://github.com/cavaloni/project-hq-evidence-showcase):** A sanitized, runnable excerpt of an AI-assisted project workspace. Demonstrates source-linked evidence, decision gates, synthetic fixtures, and tests. I directed the product and used AI-assisted implementation.
+- **[Locus Chat](https://github.com/cavaloni/locus-chat):** An experimental multi-model chat interface with branching conversations, interactive graph navigation, and local persistence.
+- **[CPAP Insight Dashboard](https://github.com/cavaloni/cpap-insight-dashboard):** An analytics prototype combining deterministic time-series tools, evidence-linked LLM explanations, and observability.
+- **Routly:** An earlier experiment in carbon-aware LLM routing using WattTime, exploring the tradeoffs between inference infrastructure and sustainability.
 
-Agentic playground: Hacking on multi-agent workflows, MCP servers, and autonomous dev tooling.
+## What I'm building toward
 
-Keeping trendy: Adding shadcn/ui, Tailwind, server components to projects just to see how far I can bend them.
+- AI-assisted research and knowledge tools that make sources, uncertainty, and decisions easy to inspect.
+- Human-centered agent workflows, tool calling, MCP integrations, evaluation, and observability.
+- Interactive visualizations and thoughtful product experiences, including science storytelling.
 
-Experimenting: Trying every new AI coding assistant I can get my hands on — Claude Code, Codebuff, ChatGLM — to see which one breaks first.
+## Technical toolkit
 
-🛠 Tech & Toys:
+**Frontend:** TypeScript, React, Next.js, React Flow, Tailwind CSS, Redux
 
-Front End: React, Next.js, Redux, SCSS, Tailwind, shadcn/ui
+**Backend & data:** Python, Node.js, Django, REST APIs, SQL, SQLite, Redis, PostgreSQL
 
-Back End / Infra: Node.js, Python, Django, Express, Redis
+**AI & infrastructure:** LLM tool integrations, MCP, structured outputs, Langfuse, OpenRouter, AWS, GCP, RunPod
 
-AI / LLMs: vLLM, HuggingFace, Mistral, OpenAI, multi-agent frameworks, Claude Code, Codebuff, ChatGLM
-
-Cloud / Deploy: AWS, GCP, RunPod, Modal, Vercel, serverless GPU orchestration
-
-Database: MongoDB, Postgres, Prisma
-
-Other Trends: microfrontends, agent orchestration, carbon-aware routing, multi-region scaling
-
-🧠 A Unique Blend:
-
-With a background in psychology, I approach software as both systems and stories. Whether I’m coding a physician dashboard for sleep apnea or spinning up a cluster of agents to argue with each other in AWS, I’m always asking: How does this actually help humans?
-
-🤝 Connect with Me:
-
-🔗 LinkedIn
-
-📸 Filmmaking Portfolio
-
-✨ Always open to collabs on weird experiments at the intersection of AI, UX, and sustainability. Bonus points if it involves multi-agents arguing, carbon-aware routing, or a dash of chaos.
+I'm especially interested in work that brings AI, research, and human-centered design together. Always happy to connect with people building thoughtful things.
